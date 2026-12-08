@@ -1,0 +1,6 @@
+interface:
+  display_name: "英文论文写作"
+  short_description: "按清楚、连贯的学术风格写英文论文，逐句检查表达与逻辑衔接，保留科学含义"
+  default_prompt: "请用 $english-paper-writing 修改这段英文，先讲清主要意思，再检查相邻句的逻辑衔接，保留专业术语、数据和实验条件。"
+policy:
+  allow_implicit_invocation: true
